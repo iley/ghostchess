@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ghostchess") (type "KiCad") (uri "${KIPRJMOD}/../lib/ghostchess.kicad_sym") (options "") (descr ""))
+	(lib (name "ghostchess_pico_w") (type "KiCad") (uri "${KIPRJMOD}/ghostchess_pico_w.kicad_sym") (options "") (descr ""))
+)
