@@ -8701,10 +8701,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b931c561-d3c8-4f45-be02-825af6046848")
 		(property "Reference" "D1"
-			(at 156.21 42.2274 90)
+			(at 149.098 41.148 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8715,7 +8714,7 @@
 			)
 		)
 		(property "Value" "SS14"
-			(at 156.21 44.7674 90)
+			(at 146.812 43.688 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9077,84 +9076,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 153.67 39.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "caa5973b-36c5-4583-9877-826da15a1d9f")
-		(property "Reference" "#PWR01"
-			(at 153.67 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 153.67 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 153.67 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 153.67 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a396832e-fabb-46e1-b297-642c7e65b158")
-		)
-		(instances
-			(project "ghostchess_brains_pico_w"
-				(path "/af5b8276-af23-485f-bb77-b0909dc24b4e"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 260.35 35.56 0)
 		(unit 1)
@@ -9469,6 +9390,84 @@
 			(project "ghostchess_brains_pico_w"
 				(path "/af5b8276-af23-485f-bb77-b0909dc24b4e"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 153.67 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e00129c7-8511-4bad-bd66-72f18df1ca7f")
+		(property "Reference" "#PWR012"
+			(at 153.67 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 153.67 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 153.67 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc2317fa-225a-45da-9aa1-2f151ed40a78")
+		)
+		(instances
+			(project "ghostchess_brains_pico_w"
+				(path "/af5b8276-af23-485f-bb77-b0909dc24b4e"
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
