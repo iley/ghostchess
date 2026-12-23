@@ -70,112 +70,7 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [
-        [
-          "courtyards_overlap|109315000|51015000|51df2f55-e162-437d-b24a-1e3f3d93bfc0|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "items_not_allowed|156415900|50200000|eaa12af6-a890-4f32-b091-dfcd08f5fd5c|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "items_not_allowed|177415900|50200000|5fcf0e76-a16c-48e6-a4df-703cea61bb52|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|125050000|75050000|51df2f55-e162-437d-b24a-1e3f3d93bfc0|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|166915900|81525000|de4a1e23-731a-47dd-9f1f-bb0e7e2311c4|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "pth_inside_courtyard|111080000|52780000|cbfa2606-3305-4ca9-8cd2-579f9714bb98|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "pth_inside_courtyard|113620000|52780000|aacc3a28-8af2-4be0-9379-7f5b697a5c15|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "pth_inside_courtyard|116160000|52780000|86a428f2-4950-4d66-b706-773d94cedc5b|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "pth_inside_courtyard|118700000|52780000|b20f9acd-0e1d-45de-8958-07f64460a243|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "pth_inside_courtyard|121240000|52780000|7d9c7dec-b585-464c-ad78-ea6b4bed2dda|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "pth_inside_courtyard|123780000|52780000|3894e2b4-1ef3-4fb1-9f00-7424756aa89a|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "pth_inside_courtyard|126320000|52780000|4dfcda96-d4f9-44bc-a62e-5742e222db5d|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "pth_inside_courtyard|128860000|52780000|6f8b25e6-cf1b-4288-a57e-cbe9324fbd0f|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "pth_inside_courtyard|131400000|52780000|d494d797-4460-4cf2-aebd-df608a9f12cc|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "pth_inside_courtyard|133940000|52780000|3e343e40-aa82-47d8-bbe0-fc515e0ff21b|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "pth_inside_courtyard|136480000|52780000|756ea317-d7d1-4104-a086-b7db5965d9f0|70d23374-2fcb-44c0-a504-a4daafba4046",
-          ""
-        ],
-        [
-          "silk_over_copper|138240000|52780000|1b34c400-abf8-455c-b7b6-48fe306ab892|3fffcad5-d3de-4f63-a8e0-df54d6d9fdcf",
-          ""
-        ],
-        [
-          "silk_overlap|113571847|56000000|23c4a197-1805-46a3-af02-1cf7ee9f8e4f|39e2d4e3-39d8-4b9d-ab2a-45707650ff95",
-          ""
-        ],
-        [
-          "silk_overlap|115540419|56000000|23c4a197-1805-46a3-af02-1cf7ee9f8e4f|276d2062-55e6-4e16-a311-448b53fc7dd0",
-          ""
-        ],
-        [
-          "silk_overlap|118095695|56000000|23c4a197-1805-46a3-af02-1cf7ee9f8e4f|4d5e34e1-0cff-47cd-9246-744c57d36fba",
-          ""
-        ],
-        [
-          "silk_overlap|120732000|56000000|23c4a197-1805-46a3-af02-1cf7ee9f8e4f|c171caf9-9cc6-4979-bae1-9b44164f34d2",
-          ""
-        ],
-        [
-          "silk_overlap|134100000|56254000|054d3541-b643-4e04-90b9-14ea619616ef|75a96d2a-2be1-4605-a693-455680b15619",
-          ""
-        ],
-        [
-          "silk_overlap|138240000|51400000|1b34c400-abf8-455c-b7b6-48fe306ab892|5ac3f6fa-901a-4f1c-804f-e81fe3a2bc5d",
-          ""
-        ],
-        [
-          "silk_overlap|138240000|54160000|1b34c400-abf8-455c-b7b6-48fe306ab892|f4e85613-b00f-4f1d-8499-a123f0e94a06",
-          ""
-        ],
-        [
-          "silk_overlap|138240000|56254000|054d3541-b643-4e04-90b9-14ea619616ef|1b34c400-abf8-455c-b7b6-48fe306ab892",
-          ""
-        ],
-        [
-          "starved_thermal|157225900|56150000|f3b2c1c1-e837-4559-ae33-2361445d6431|2a838a7a-764b-487d-831c-f6a2532610e8|B.Cu",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -220,8 +115,8 @@
         "pth_inside_courtyard": "error",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
-        "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
@@ -671,6 +566,14 @@
       {
         "netclass": "Power",
         "pattern": "Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(A1-VSYS)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
       }
     ]
   },

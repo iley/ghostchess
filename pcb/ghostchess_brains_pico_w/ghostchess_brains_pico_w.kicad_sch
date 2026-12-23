@@ -7364,12 +7364,12 @@
 		(uuid "8dace128-72f2-4e42-bc7d-7ea42f06db33")
 	)
 	(label "USER2"
-		(at 135.89 85.09 180)
+		(at 181.61 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "8fbd6fd6-99ff-4289-9d7e-46609f6787ae")
 	)
@@ -7404,12 +7404,12 @@
 		(uuid "9eb9f0b4-6886-4ecd-871a-c3a3b6c42896")
 	)
 	(label "USER3"
-		(at 181.61 97.79 0)
+		(at 135.89 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a1473af2-c71b-4077-8b54-2854de06ca83")
 	)
