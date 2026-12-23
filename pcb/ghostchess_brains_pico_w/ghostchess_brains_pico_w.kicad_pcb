@@ -1326,12 +1326,6 @@
 		(path "/e52b87e9-a412-434c-9336-7f42fc2a46a5")
 		(sheetname "/")
 		(sheetfile "ghostchess_brains_pico_w.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "12" "13" "14" "16")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1363,26 +1357,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "5372e02d-74d2-43b8-baa3-8c861b55cbb8")
-		)
-		(fp_line
-			(start -5 3)
-			(end 68 3)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "23c4a197-1805-46a3-af02-1cf7ee9f8e4f")
-		)
-		(fp_line
-			(start -5 28)
-			(end -5 3)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "0099e797-ba90-4907-bb6a-e31952d49ca6")
 		)
 		(fp_line
 			(start -1.5 -3)
@@ -1433,26 +1407,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "4ef4d53a-a85e-41c4-b03c-9b65be4c4c13")
-		)
-		(fp_line
-			(start 68 3)
-			(end 68 28)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "75a96d2a-2be1-4605-a693-455680b15619")
-		)
-		(fp_line
-			(start 68 28)
-			(end -5 28)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a3c08c3c-5844-4213-ba57-4a3b9f2c4c8a")
 		)
 		(fp_line
 			(start 72.14 -2.64)
@@ -2615,7 +2569,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 -1.43 0)
+			(at 4.2 -0.1 0)
 			(layer "B.SilkS")
 			(uuid "c0a3dc5f-6a41-4e13-af2b-14bba64310fe")
 			(effects
